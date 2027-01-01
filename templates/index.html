@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZINO Calculator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <main class="calculator">
+        <h1>ZINO</h1>
+        <p>Smart Scientific Calculator</p>
+
+        <label>Select operation</label>
+
+        <select id="operation">
+            <option value="addition">Addition</option>
+            <option value="subtraction">Subtraction</option>
+            <option value="division">Division</option>
+            <option value="multiplication">Multiplication</option>
+            <option value="square_root">Square Root</option>
+            <option value="modulus">Modulus</option>
+            <option value="variance">Variance</option>
+            <option value="standard_deviation">Standard Deviation</option>
+            <option value="factorial">Factorial</option>
+        </select>
+
+        <label>Enter numbers (separate with commas)</label>
+
+        <input
+            type="text"
+            id="numbers"
+            placeholder="Example: 10, 20"
+        >
+
+        <button onclick="calculate()">Calculate</button>
+
+        <div id="result">
+            Your answer will appear here.
+        </div>
+    </main>
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
